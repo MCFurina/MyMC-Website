@@ -123,6 +123,9 @@ button {
     margin-right: auto;
     margin-bottom: 10px;
 }
+.center-card-text {
+    font-size: 20px;
+}
 .center-card-card {
     display: flex;
     flex-direction: column;
@@ -134,12 +137,20 @@ button {
     padding: 15px;
     color: black;
 }
+.center-card-card-title {
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.center-card-card-text {
+    font-size: 20px;
+}
 .card-box {
     padding: 0 16px;
 }
 .btn {
     border: 1px solid rgba(0, 0, 0, 0.2);
-    padding: 15px;
+    padding: 12px;
     width: fit-content;
     text-decoration: none;
     color: inherit;
@@ -225,7 +236,18 @@ button {
         display: none;
     }
     .center-card-title {
-        font-size: 25px;
+        font-size: 20px;
+    }
+    .center-card-text {
+        font-size: 16px;
+    }
+    .center-card-card-title {
+        font-size: 16px;
+        margin-bottom: 10px;
+        font-weight: bold;
+    }
+    .center-card-card-text {
+        font-size: 16px;
     }
 }
 @media (prefers-color-scheme: dark) {
