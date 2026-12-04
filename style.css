@@ -126,6 +126,15 @@ button {
 .center-card-text {
     font-size: 20px;
 }
+.center-card-card-box {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: stretch;
+    margin-top: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
 .center-card-card {
     display: flex;
     flex-direction: column;
@@ -240,6 +249,9 @@ button {
     }
     .center-card-text {
         font-size: 16px;
+    }
+    .center-card-card-box {
+        flex-direction: column;
     }
     .center-card-card-title {
         font-size: 16px;
